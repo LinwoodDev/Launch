@@ -9,11 +9,11 @@
     "preview": "astro preview",
     "astro": "astro"
   },
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.28.0",
   "dependencies": {
-    "@linwooddev/style": "^0.4.2",
-    "astro": "^7.3.2",
-    "sass": "^1.104.0",
+    "@linwooddev/style": "^0.4.3",
+    "astro": "^7.4.14",
+    "sass": "^1.108.2",
     "typescript": "^7.0.2"
   }
 }
